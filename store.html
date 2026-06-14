@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameVerse Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+:root{--c:#00f5ff;--p:#ff006e;--g:#39ff14;--pu:#bf00ff;--o:#ff6b00;--dark:#020208;--bg:#07071a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;background:linear-gradient(180deg,#020208,#07071a);color:#fff;font-family:'Rajdhani',sans-serif;}
+a{text-decoration:none;color:inherit}
+.page-wrap{padding:3rem 2rem;max-width:1200px;margin:0 auto}
+header{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.title{font-family:'Orbitron',sans-serif;font-size:clamp(2.5rem,4vw,4.5rem);letter-spacing:0.1em;line-height:1.05;}
+.subtitle{font-family:'Share Tech Mono',monospace;color:rgba(255,255,255,.55);margin-top:1rem;max-width:640px;line-height:1.75;}
+.cta-group{display:flex;flex-wrap:wrap;gap:1rem;}
+.btn-neon,.btn-fire{display:inline-flex;align-items:center;gap:.5rem;font-family:'Rajdhani',sans-serif;font-weight:700;text-transform:uppercase;border-radius:4px;padding:.9rem 2.2rem;transition:all .3s;cursor:pointer;}
+.btn-neon{background:transparent;border:1.5px solid var(--c);color:var(--c);position:relative;overflow:hidden;}
+.btn-neon::before{content:'';position:absolute;inset:0;background:var(--c);transform:translateX(-101%);transition:transform .45s;opacity:.1;}
+.btn-neon:hover::before{transform:translateX(0)}
+.btn-fire{background:linear-gradient(135deg,var(--c),var(--p));color:var(--dark);border:none;}
+.btn-fire:hover{transform:translateY(-3px);box-shadow:0 15px 45px rgba(0,245,255,.25)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;margin-top:2rem}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:20px;overflow:hidden;backdrop-filter:blur(12px);min-height:320px;display:flex;flex-direction:column;}
+.card-img{height:180px;width:100%;object-fit:cover}
+.card-body{padding:1.4rem;display:flex;flex-direction:column;gap:.75rem;}
+.card-tag{font-size:.78rem;color:var(--c);letter-spacing:1px;text-transform:uppercase}
+.card-title{font-family:'Orbitron',sans-serif;font-size:1.2rem;line-height:1.2;}
+.card-price{font-size:1.05rem;color:var(--g);font-weight:700}
+.card-text{color:rgba(255,255,255,.65);line-height:1.7;flex:1}
+.footer{margin-top:3rem;padding:1.5rem 1.75rem;border:1px solid rgba(255,255,255,.08);border-radius:18px;background:rgba(255,255,255,.03);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.footer a{color:var(--c);}
+</style>
+</head>
+<body>
+<div class="page-wrap">
+<header>
+  <div>
+    <div class="title">GameVerse Store</div>
+    <p class="subtitle">Browse premium titles, hot deals, and game collections across every genre. Find the perfect next adventure or upgrade your library.</p>
+  </div>
+  <div class="cta-group">
+    <a class="btn-neon" href="index.html">Back Home</a>
+    <a class="btn-fire" href="buy.html">Buy Now</a>
+  </div>
+</header>
+<section class="grid">
+  <article class="card">
+    <img class="card-img" src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&h=500&fit=crop&q=85" alt="Action RPG">
+    <div class="card-body">
+      <div class="card-tag">Featured</div>
+      <div class="card-title">ELDEN RING NIGHTREIGN</div>
+      <div class="card-price">$59.99</div>
+      <p class="card-text">The latest expansion with new open worlds, co-op raids, and legendary boss encounters.</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="card-img" src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=800&h=500&fit=crop&q=85" alt="Open World">
+    <div class="card-body">
+      <div class="card-tag">Best Seller</div>
+      <div class="card-title">GTA VI</div>
+      <div class="card-price">$69.99</div>
+      <p class="card-text">Explore the biggest open world yet with rich storytelling, competitive modes, and endless customizations.</p>
+    </div>
+  </article>
+  <article class="card">
+    <img class="card-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop&q=85" alt="Indie">
+    <div class="card-body">
+      <div class="card-tag">Indie Pick</div>
+      <div class="card-title">HADES II</div>
+      <div class="card-price">$29.99</div>
+      <p class="card-text">Fast-paced roguelike action with stunning art, addictive replayability, and rich narrative choices.</p>
+    </div>
+  </article>
+</section>
+<div class="footer">
+  <span>Ready to play? Head to checkout when you're ready.</span>
+  <a class="btn-fire" href="buy.html">Proceed to Buy</a>
+</div>
+</div>
+</body>
+</html>

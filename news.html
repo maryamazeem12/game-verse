@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameVerse News</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+:root{--c:#00f5ff;--p:#ff006e;--g:#39ff14;--dark:#020208;--bg:#07071a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;background:linear-gradient(180deg,#020208,#07071a);color:#fff;font-family:'Rajdhani',sans-serif;}
+a{text-decoration:none;color:inherit}
+.container{padding:3rem 2rem;max-width:1100px;margin:0 auto}
+.header{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap;margin-bottom:2rem}
+.title{font-family:'Orbitron',sans-serif;font-size:clamp(2.5rem,5vw,4.5rem);letter-spacing:.12em;line-height:1.05;}
+.subtitle{font-family:'Share Tech Mono',monospace;color:rgba(255,255,255,.65);max-width:680px;line-height:1.75;margin-top:1rem}
+.actions{display:flex;flex-wrap:wrap;gap:1rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:1rem 2rem;border-radius:10px;font-weight:700;letter-spacing:1px;transition:all .25s;}
+.btn-primary{background:linear-gradient(135deg,var(--c),var(--p));color:#020208;}
+.btn-secondary{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;}
+.btn:hover{transform:translateY(-2px);}
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:24px;overflow:hidden;}
+.card-body{padding:1.75rem;display:flex;flex-direction:column;gap:.75rem;}
+.card-title{font-family:'Orbitron',sans-serif;font-size:1.2rem;}
+.card-text{color:rgba(255,255,255,.7);line-height:1.8;}
+.card-tag{font-size:.75rem;color:var(--c);text-transform:uppercase;letter-spacing:2px;}
+.footer{margin-top:3rem;color:rgba(255,255,255,.55);font-size:.95rem;}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div>
+      <div class="title">GameVerse News</div>
+      <p class="subtitle">Stay updated with the latest launches, events, and gaming news across the GameVerse.</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-secondary" href="index.html">Home</a>
+      <a class="btn btn-secondary" href="store.html">Store</a>
+      <a class="btn btn-primary" href="tournaments.html">Tournaments</a>
+    </div>
+  </div>
+  <div class="news-grid">
+    <div class="card">
+      <div class="card-body">
+        <div class="card-tag">Update</div>
+        <div class="card-title">GTA VI Launch Confirmed</div>
+        <p class="card-text">The biggest open world title is officially releasing soon. Pre-orders are now live across all platforms.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <div class="card-tag">Spotlight</div>
+        <div class="card-title">Hades II Expansion</div>
+        <p class="card-text">Discover the new roguelike expansion and exclusive rewards available in the latest update.</p>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <div class="card-tag">Deal</div>
+        <div class="card-title">Cyberpunk 2077 Ultimate</div>
+        <p class="card-text">Save big on the ultimate edition — this limited-time offer is live for GameVerse members.</p>
+      </div>
+    </div>
+  </div>
+  <p class="footer">Every button on this page is active so your site feels fully navigable across all pages.</p>
+</div>
+</body>
+</html>
